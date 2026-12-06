@@ -20,3 +20,8 @@
   focus: "Audiocodes SBC and VoIP Solutions"
   items:
     - "Audiocodes SBC in Microsoft Teams Environment Essential & Configuration"
+
+- vendor: "Anthropic"
+  focus: "Claude AI Model and its Applications"
+  items:
+    - "Claude Certified Associate - Foundations"
